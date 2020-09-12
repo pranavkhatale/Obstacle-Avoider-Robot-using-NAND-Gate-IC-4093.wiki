@@ -40,7 +40,7 @@ The robot has been developed and programmed by IC 4093 control. Designed to move
 | RMT 3,4,5 | 2 pin Relimate Connector for Motors & Battery [3 Units] |
 | 2-Pencil Cell Socket | AA Size [1 Unit] |
 | AA Batteries | 1.5 V [2 Units] |
-| Caster wheel | [2 Units] |
+| Caster wheel | [1 Units] |
 | Nuts & Bolts | [14 Units] |
 | Screws | [4 Units] |
 | Metal Strips | 5 holes [2 Units] |
