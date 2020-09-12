@@ -39,9 +39,9 @@ Main Board-
 
 | Sensor Board | |
 |---|---|
-| SP1, SP2 | Sensor PCB (design it using EDA tool) | 
-| SE1, SE2 | LTH 1550-01 |
-| RMT 1, 2 | 3 pin Relimate Connector |
+| SP1, SP2 | Sensor PCB (design it using EDA tool) [2 Units] | 
+| SE1, SE2 | LTH 1550-01 [2 Units] |
+| RMT 1, 2 | 3 pin Relimate Connector [2 Units] |
 
 ## Schematic Diagram :
 ![Schematic Diagram](https://github.com/pranavkhatale/Obstacle-Avoider-Robot-using-NAND-Gate-IC-4093/blob/master/Schematic%20Diagram.jpg?raw=true)
