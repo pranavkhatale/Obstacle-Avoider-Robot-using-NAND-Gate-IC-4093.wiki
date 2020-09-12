@@ -46,8 +46,9 @@ The robot has been developed and programmed by IC 4093 control. Designed to move
 | Metal Strips | 5 holes [2 Units] |
 | Single Angle Metal Strip | (1✕1) holes [2 Units] |
 | 2 Motor Robot Metal Chasis | |
-| Robot Tyres | |
+| Robot BO Motor Tyres | 10 mm [2 Units] |
 | Soldering Wire | |
+| Soldering Flux | |
 
 | **_LTH 1550-01 Sensor Board_** | |
 |---|---|
