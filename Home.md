@@ -43,7 +43,7 @@ The robot has been developed and programmed by IC control. Designed to move inde
 | Caster wheel | [2 Units] |
 | Nuts & Bolts | [14 Units] |
 | Screws | 4 Units |
-| Robot Chasis | |
+| 2 Motor Robot Metal Chasis | |
 | Robot Tyres | |
 | Soldering Wire |  |
 | Metal Strips | 5 holes [2 Units] |
