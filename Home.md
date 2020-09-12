@@ -36,15 +36,16 @@ Main Board-
 |---|---|
 | M1, M2 | Motors (BO2 60 rpm) [2 Units] |
 | S1 | Slide Switch (SPDT) [1 Unit] |
-| RMT 3,4,5 | 2 pin Relimate Connector [3 Units] |
+| RMT 3,4,5 | 2 pin Relimate Connector for Motors & Battery [3 Units] |
 | 2-Pencil Cell Scocket | 1 Unit |
+
 
 | Sensor Board | |
 |---|---|
 | SP1, SP2 | Sensor PCB (design it using EDA tool) [2 Units] | 
 | SE1, SE2 | LTH 1550-01 [2 Units] |
 | RMT 1, 2 | 3 pin Relimate Connector for Sensor Pair [2 Units] |
-| RMT 3, 4 | 2 pin Relimate Connector  for Motors [2 Units] |
+
 
 ## Schematic Diagram :
 ![Schematic Diagram](https://github.com/pranavkhatale/Obstacle-Avoider-Robot-using-NAND-Gate-IC-4093/blob/master/Schematic%20Diagram.jpg?raw=true)
