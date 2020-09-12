@@ -11,9 +11,10 @@ Main Board-
 | Resistors| |
 |---|---|
 | R1, R3 | 27 Ω [2 Units] |
-| R5, R7, R8, R11, R12 | 500 kΩ [5 Units] |
+| R5 | 500 kΩ [1 Unit] |
 | R2, R4, R6, R9, R10, R13 | 1 kΩ [6 Units] |
 | R14 | 100 kΩ [1 Unit] |
+| R7, R8, R11, R12 | 500 Ω [4 Units] | 
 
 | Presets| |
 |---|---|
