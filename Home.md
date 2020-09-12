@@ -2,8 +2,44 @@
 
 ![Project Image](https://github.com/pranavkhatale/Obstacle-Avoider-Robot-using-NAND-Gate-IC-4093/blob/master/Final%20Project%20Image.jpg?raw=true)
 
-DESCRIPTION AND WORKING:-
-The robot has been developed and programmed by IC control. Designed to move independently and avoid obstacles by either moving left, right or backward. Then the robot will move forward by using infrared sensors to adjust their moving. Obstacles avoider programmer use Otto 4 legs which rely upon two infrared emitter & receiver to sense obstacles in its environment then the programmed will order to avoid the obstacle by either stop, moving backward or change direction to move forward. First and foremost the two sensors are connected at the front of the robot to sense the obstacle. The sensor consists of an IR led and IR sensor pair, the light transmitted from the led is reflected from the obstacle which comes in front of the robot. The reflected light is sensed by the sensor and the resistance decreases and the output voltage increases, which is passed through the diode and then the I.C. pin no. 12 & 13 of 1/4 NAND GATE is held logically high which makes pin no. 11 low and then fed to pin no. 8 & 9 of 1/3 NAND GATE results in pin no. 10 high, the logic high thus received is fed to the another two NAND gates 1/1 and 1/2 for the motion of two motors. When the output logic is high at the pin no. 10 of I.C. 4089 ( QUAD NAND GATE ) and is fed to other NAND gates 1/1 and 1/2 to get the logic low as output at pin no. 3 and 4. The transistor bridge system is connected to increase the current for the motors to run. Two PNP transistors 9012 and four NPN 9013 transistors are connected to make the motor drive efficiently. Two such transistor array is connected for the two motors to drive the robot.
+Description & Working:
+>
+The robot has been developed and programmed by IC control. Designed to move independently and avoid obstacles by either moving left, right or backward. Then the robot will move forward by using infrared sensors to adjust their moving. Obstacles avoider programmer use Otto 4 legs which rely upon two infrared emitter & receiver to sense obstacles in its environment then the programmed will order to avoid the obstacle by either stop, moving backward, or change direction to move forward. First and foremost the two sensors are connected at the front of the robot to sense the obstacle. The sensor consists of an IR led and IR sensor pair, the light transmitted from the led is reflected from the obstacle which comes in front of the robot. The reflected light is sensed by the sensor and the resistance decreases and the output voltage increases, which is passed through the diode and then the I.C. pin no. 12 & 13 of 1/4 NAND GATE is held logically high which makes pin no. 11 low and then fed to pin no. 8 & 9 of 1/3 NAND GATE results in pin no. 10 high, the logic high thus received is fed to the another two NAND gates 1/1 and 1/2 for the motion of two motors. When the output logic is high at the pin no. 10 of I.C. 4089 ( QUAD NAND GATE ) and is fed to other NAND gates 1/1 and 1/2 to get the logic low as output at pin no. 3 and 4. The transistor bridge system is connected to increase the current for the motors to run. Two PNP transistors 9012 and four NPN 9013 transistors are connected to make the motor drive efficiently. Two such transistor array is connected for the two motors to drive the robot.
+
+## Parts List:
+Main Board-
+| Resistors| |
+|---|---|
+| R1, R3 | 27 Ω [2 Units] |
+| R5, R7, R8, R11, R12 | 500 kΩ [5 Units] |
+| R2, R4, R6, R9, R10, R13 | 1 kΩ [6 Units] |
+| R14 | 100 kΩ [1 Unit] |
+
+| Presets| |
+|---|---|
+| PR1, PR2 | 10 kΩ [2 Units] |
+
+| Capacitors | |
+| C1, C2 | 10 µF/16 V [2 Units] |
+
+| Semiconductors | |
+|---|---|
+| D1, D2, D3 | 1N4148 [3 Units] |
+| T1, T2, T7, T8 | 9012 [4 Units] |
+| T3, T4, T5, T6, T9, T10, T11, T12 | 9013 [8 Unit] |
+| IC1 | 4093 [1 Unit] |
+| IC Socket (SC1) | 14 pins [1 Unit] |
+
+| Accessories | |
+|---|---|
+| M1, M2 | Motors (BO2 60 rpm) [2 Units] |
+| S1 | Slide Switch (SPDT) [1 Unit] |
+| RMT 3,4,5 | 2 pin Relimate Connector [3 Units] |
+
+| Sensor Board | |
+| SP1, SP2 | Sensor PCB (design it using EDA tool) | 
+| SE1, SE2 | LTH 1550-01 |
+| RMT 1, 2 | 3 pin Relimate Connector |
 
 ## Schematic Diagram :
 ![Schematic Diagram](https://github.com/pranavkhatale/Obstacle-Avoider-Robot-using-NAND-Gate-IC-4093/blob/master/Schematic%20Diagram.jpg?raw=true)
