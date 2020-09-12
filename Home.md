@@ -40,23 +40,25 @@ The robot has been developed and programmed by IC control. Designed to move inde
 | RMT 3,4,5 | 2 pin Relimate Connector for Motors & Battery [3 Units] |
 | 2-Pencil Cell Socket | AA Size [1 Unit] |
 | AA Batteries | 1.5 V [2 Units] |
+| Caster wheel | [2 Units] |
+| Nuts & Bolts | [14 Units] |
+| Screws | 4 Units |
 | Robot Chasis | |
 | Robot Tyres | |
-| Caster wheel | [2 Units] |
-| Long Nose Plier |  |
-| Soldering Iron along with Stand |  |
-| Diagonal Cutter |  |
 | Soldering Wire |  |
-| Nuts & Bolts | [13 Units] |
-| Screws | 4 Units |
-| Screw Driver | |
+
+| Required Tools |
+|---|---|
+| Screw Driver |
+| Diagonal Cutter |
+| Long Nose Plier |
+| Soldering Iron along with Stand |
 
 | Sensor Board | |
 |---|---|
 | SP1, SP2 | Sensor PCB (design it using EDA tool) [2 Units] | 
 | SE1, SE2 | LTH 1550-01 [2 Units] |
 | RMT 1, 2 | 3 pin Relimate Connector for Sensor Pair [2 Units] |
-
 
 ## Schematic Diagram :
 ![Schematic Diagram](https://github.com/pranavkhatale/Obstacle-Avoider-Robot-using-NAND-Gate-IC-4093/blob/master/Schematic%20Diagram.jpg?raw=true)
