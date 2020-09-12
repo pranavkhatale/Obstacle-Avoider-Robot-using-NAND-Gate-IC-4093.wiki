@@ -46,6 +46,8 @@ The robot has been developed and programmed by IC control. Designed to move inde
 | Robot Chasis | |
 | Robot Tyres | |
 | Soldering Wire |  |
+| Metal Strips | 5 holes [2 Units] |
+| Single Angle Metal Strip | (1✕1) holes [2 Units] |
 
 | Required Tools |
 |---|
