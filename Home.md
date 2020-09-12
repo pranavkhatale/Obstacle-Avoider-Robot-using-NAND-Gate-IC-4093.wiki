@@ -20,6 +20,7 @@ Main Board-
 | PR1, PR2 | 10 kΩ [2 Units] |
 
 | Capacitors | |
+|---|---|
 | C1, C2 | 10 µF/16 V [2 Units] |
 
 | Semiconductors | |
