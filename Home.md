@@ -48,7 +48,7 @@ The robot has been developed and programmed by IC control. Designed to move inde
 | Soldering Wire |  |
 
 | Required Tools |
-|---|---|
+|---|
 | Screw Driver |
 | Diagonal Cutter |
 | Long Nose Plier |
