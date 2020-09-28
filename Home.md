@@ -12,7 +12,7 @@ The robot has been developed and programmed by IC 4093 control. Designed to move
 ## _**Parts List:**_
 ### _**Main PCB Board & Sensor PCB Board -**_
 
-| **_Resistors_** | |
+| **_Resistors_** | **_Quantity_** |
 |---|---|
 | R1, R3 | 27 Ω [2 Units] |
 | R5 | 500 kΩ [1 Unit] |
@@ -20,15 +20,15 @@ The robot has been developed and programmed by IC 4093 control. Designed to move
 | R14 | 100 kΩ [1 Unit] |
 | R7, R8, R11, R12 | 500 Ω [4 Units] | 
 
-| **_Presets_** | |
+| **_Presets_** | **_Quantity_** |
 |---|---|
 | PR1, PR2 | 10 kΩ [2 Units] |
 
-| **_Capacitors_** | |
+| **_Capacitors_** | **_Quantity_** |
 |---|---|
 | C1, C2 | 10 µF/16 V [2 Units] |
 
-| **_Semiconductors_** | |
+| **_Semiconductors_** | **_Quantity_** |
 |---|---|
 | D1, D2, D3 | 1N4148 [3 Units] |
 | T1, T2, T7, T8 | 9012 [4 Units] |
@@ -36,7 +36,7 @@ The robot has been developed and programmed by IC 4093 control. Designed to move
 | IC1 | 4093 [1 Unit] |
 | IC Socket (SC1) | 14 pins [1 Unit] |
 
-| **_Other Accessories_** | |
+| **_Other Accessories_** | **_Quantity_** |
 |---|---|
 | M1, M2 | Motors (BO2 60 rpm) [2 Units] |
 | S1 | Slide Switch (SPDT) [1 Unit] |
@@ -53,7 +53,7 @@ The robot has been developed and programmed by IC 4093 control. Designed to move
 | Soldering Wire | |
 | Soldering Flux | |
 
-| **_LTH 1550-01 Sensor Board_** | |
+| **_LTH 1550-01 Sensor Board_** | **_Quantity_** |
 |---|---|
 | SP1, SP2 | Sensor PCB (design it using EDA tool) [2 Units] | 
 | SE1, SE2 | LTH 1550-01 [2 Units] |
